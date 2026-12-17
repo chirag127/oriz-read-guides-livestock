@@ -1,0 +1,47 @@
+---
+import { Card, CardDescription, CardHeader, CardTitle } from '@chirag127/oriz-shell/ui/card'
+import PostCard from '@/components/PostCard.astro'
+import BlogLayout from '@/layouts/BlogLayout.astro'
+import { webSiteJsonLd } from '@/lib/jsonld'
+import { getPosts, postsIn } from '@/lib/posts'
+import { SITE, withBase } from '@/lib/site'
+import { CATEGORIES, categoryHref } from '@/lib/taxonomy'
+
+const posts = getPosts()
+const pillars = posts.filter((p) => p.frontmatter.type === 'pillar')
+const latest = posts.slice(0, 6)
+const grid = 'grid gap-4 [grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))]'
+---
+<BlogLayout jsonLd={[webSiteJsonLd({ name: SITE.name, url: SITE.url, description: SITE.description })]}>
+  <div class="space-y-2">
+    <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Livestock care in India</h1>
+    <p class="text-lg text-muted-foreground">Plain guides to cattle, buffalo, goats and poultry: health, vaccination, feed, dairy business and government schemes. Every fact comes with a dated DAHD, NDDB or ICAR source. Not veterinary advice.</p>
+  </div>
+  <h2 id="topics" class="mt-6 scroll-mt-4 text-xl font-semibold">Topics</h2>
+  <ul class={`mt-3 ${grid}`}>
+    {CATEGORIES.map((c) => {
+      const count = postsIn(c.slug).length
+      return (
+        <li>
+          <a href={withBase(categoryHref(c.slug))} class="block h-full rounded-xl outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+            <Card size="sm" className="h-full transition-colors hover:bg-muted">
+              <CardHeader>
+                <p class="text-sm text-muted-foreground">{count === 1 ? '1 guide' : `${count} guides`}</p>
+                <CardTitle className="text-lg"><h3>{c.title}</h3></CardTitle>
+                <CardDescription>{c.description}</CardDescription>
+              </CardHeader>
+            </Card>
+          </a>
+        </li>
+      )
+    })}
+  </ul>
+  {pillars.length > 0 && (
+    <>
+      <h2 id="pillars" class="mt-10 scroll-mt-4 text-xl font-semibold">Complete guides</h2>
+      <ul class={`mt-3 ${grid}`}>{pillars.map((p) => <li><PostCard post={p} /></li>)}</ul>
+    </>
+  )}
+  <h2 id="latest" class="mt-10 scroll-mt-4 text-xl font-semibold">Latest guides</h2>
+  <ul class={`mt-3 ${grid}`}>{latest.map((p) => <li><PostCard post={p} /></li>)}</ul>
+</BlogLayout>

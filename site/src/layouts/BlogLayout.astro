@@ -1,0 +1,75 @@
+---
+import '@/styles/global.css'
+import GuideLayout from '@chirag127/oriz-shell/GuideLayout.astro';
+import CategorySidebar from '@/components/CategorySidebar.astro'
+import { SITE, SOURCE_HREF, withBase } from '@/lib/site'
+import { CATEGORIES, categoryHref } from '@/lib/taxonomy'
+
+interface Props {
+  summary?: string;
+  checklist?: readonly string[];
+  sources?: readonly (string | { label: string; href: string })[];
+  related?: readonly { title: string; href: string; description?: string }[];
+  title?: string
+  description?: string
+  noindex?: boolean
+  jsonLd?: Record<string, unknown>[]
+  breadcrumbs?: { label: string; href: string }[]
+  category?: string
+  sub?: string
+  toc?: { id: string; title: string; depth: number }[]
+}
+const {
+  title = `${SITE.name}: ${SITE.tagline}`,
+  description = SITE.description,
+  noindex = false,
+  jsonLd = [],
+  breadcrumbs = [],
+  category = '',
+  sub = '',
+  toc = [],
+} = Astro.props
+const nav = [
+  { label: 'Topics', href: withBase('/#topics') },
+  { label: 'Complete guides', href: withBase('/#pillars') },
+  { label: 'All Oriz blogs', href: 'https://oriz.in/blog/' },
+]
+const topic = (c: (typeof CATEGORIES)[number]) => ({ label: c.title, href: withBase(categoryHref(c.slug)) })
+const more = [
+  { label: 'All blogs', href: 'https://oriz.in/blog/' },
+  { label: 'Privacy', href: 'https://oriz.in/legal/privacy/' },
+  { label: 'Source code (MIT)', href: SOURCE_HREF },
+]
+const guide = {
+  summary: Astro.props.summary,
+  checklist: Astro.props.checklist,
+  sources: Astro.props.sources,
+  related: Astro.props.related,
+};
+---
+<GuideLayout
+  title={title}
+  description={description}
+  siteName="Oriz Livestock"
+  siteUrl={SITE.url}
+  jsonLd={jsonLd}
+  breadcrumbs={breadcrumbs}
+  noindex={noindex}
+  name="Oriz Livestock"
+  homeHref={withBase('/')}
+  section="Livestock"
+  nav={nav}
+  blurb={SITE.description}
+  sectionTitle="Topics"
+  links={CATEGORIES.slice(0, 4).map(topic)}
+  topicsTitle="More topics"
+  topics={CATEGORIES.slice(4).map(topic)}
+  more={more}
+  credit="General information, not financial, tax or legal advice."
+  {...guide}
+>
+  <div class="flex w-full flex-col lg:flex-row lg:gap-8">
+    <CategorySidebar category={category} sub={sub} toc={toc} />
+    <article class="min-w-0 flex-1"><slot /></article>
+  </div>
+</GuideLayout>
