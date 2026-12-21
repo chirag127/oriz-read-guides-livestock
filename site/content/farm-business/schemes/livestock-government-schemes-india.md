@@ -22,9 +22,8 @@ sources:
   - https://www.dahd.gov.in/static/uploads/2025/08/828fa6d6df038328cf81813881f708d2.pdf
   - https://www.dahd.gov.in/static/uploads/2025/07/f2a93a472b4c4f13bc0364f1863ae584.pdf
   - https://www.dahd.gov.in/static/uploads/2025/07/7733b740b571d1b9f9634d805978139e.pdf
+notAdvice: true
 ---
-
-<NotAdvice />
 
 ## In short
 
@@ -50,7 +49,7 @@ sources:
 
 ## Livestock Health and Disease Control Programme (LHDCP)
 
-LHDCP funds vaccination, disease surveillance, veterinary hospitals and Mobile Veterinary Units reached on 1962. States and UTs run the services. You do not apply; you use the service. See [1962 helplines](/blog/livestock/veterinary-helplines-1962-india/).
+LHDCP funds vaccination, disease surveillance, veterinary hospitals and Mobile Veterinary Units reached on 1962. States and UTs run the services. You do not apply; you use the service. See [1962 helplines](../../health/helplines/veterinary-helplines-1962-india.md).
 
 ## National Animal Disease Control Programme (NADCP)
 

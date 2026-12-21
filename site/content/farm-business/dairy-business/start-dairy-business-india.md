@@ -20,9 +20,8 @@ sources:
   - https://www.dahd.gov.in/static/uploads/2025/07/f2a93a472b4c4f13bc0364f1863ae584.pdf
   - https://www.nddb.coop/sites/default/files/pdfs/Handbook-of-Good-Dairy-Husbandry-Practices.pdf
   - https://www.dahd.gov.in/offerings
+notAdvice: true
 ---
-
-<NotAdvice />
 
 ## In short
 
@@ -80,7 +79,7 @@ DAHD lists three animal husbandry and fisheries KCC options:
 
 Interest subvention applies only up to **Rs 2 lakh**. Ask your bank for the current rate.
 
-For dairy processing and value addition, **AHIDF** offers **3% interest subvention** on loans of up to **90%** of project cost, per DAHD's FAQ. It does not cover land, working capital or personal vehicles. See [schemes](/blog/livestock/livestock-government-schemes-india/).
+For dairy processing and value addition, **AHIDF** offers **3% interest subvention** on loans of up to **90%** of project cost, per DAHD's FAQ. It does not cover land, working capital or personal vehicles. See [schemes](../schemes/livestock-government-schemes-india.md).
 
 ## Common risks
 

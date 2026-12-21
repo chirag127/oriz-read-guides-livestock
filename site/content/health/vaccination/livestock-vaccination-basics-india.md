@@ -20,9 +20,8 @@ sources:
   - https://icar.org.in/sites/default/files/2022-06/Vaccines-for-Livestock-and-Poultry.pdf
   - https://icar.org.in/sites/default/files/2022-06/Gaushala-Booklet_Eng-Oct-2020.pdf
   - https://epubs.icar.org.in/index.php/IndFarm/article/download/118205/47479/329065
+notAdvice: true
 ---
-
-<NotAdvice />
 
 ## In short
 
@@ -60,11 +59,11 @@ ICAR's gaushala booklet lists HS and BQ at 6 months with a yearly May to June re
 
 ## Goat schedule
 
-An ICAR kid schedule gives PPR at 3 months (repeat every 3 years), and enterotoxaemia, FMD and goat pox at 3 to 4 months with a booster 3 to 4 weeks later. Enterotoxaemia repeats every 4 to 6 months, FMD every 6 months and goat pox yearly. See the [goat guide](/blog/livestock/goat-farming-care-india/).
+An ICAR kid schedule gives PPR at 3 months (repeat every 3 years), and enterotoxaemia, FMD and goat pox at 3 to 4 months with a booster 3 to 4 weeks later. Enterotoxaemia repeats every 4 to 6 months, FMD every 6 months and goat pox yearly. See the [goat guide](../../animals/goats/goat-farming-care-india.md).
 
 ## Poultry schedule
 
-ICAR lists live RD-F Ranikhet vaccine for chicks aged 1 to 5 days, and R2B around 8 weeks, repeated 8 to 10 weeks later. Marek's and Gumboro plans depend on the hatchery. See the [poultry guide](/blog/livestock/backyard-poultry-care-india/).
+ICAR lists live RD-F Ranikhet vaccine for chicks aged 1 to 5 days, and R2B around 8 weeks, repeated 8 to 10 weeks later. Marek's and Gumboro plans depend on the hatchery. See the [poultry guide](../../animals/poultry/backyard-poultry-care-india.md).
 
 ## Safe vaccination practice
 

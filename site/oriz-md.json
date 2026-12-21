@@ -1,0 +1,14 @@
+{
+  "topic": "livestock",
+  "name": "Livestock",
+  "summary": "Cattle, buffalo, goat and poultry care, feed, dairy business and schemes.",
+  "linkForm": "/blog/livestock/{slug}/",
+  "alerts": {
+    "NOTE": "info",
+    "TIP": "tip",
+    "WARNING": "warning"
+  },
+  "notAdvice": {
+    "true": "<NotAdvice />"
+  }
+}

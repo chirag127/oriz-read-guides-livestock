@@ -20,9 +20,8 @@ sources:
   - https://www.dahd.gov.in/schemes-programmes/lhdcp
   - https://icar.org.in/sites/default/files/2022-06/Vaccines-for-Livestock-and-Poultry.pdf
   - https://www.dahd.gov.in/static/uploads/2025/08/828fa6d6df038328cf81813881f708d2.pdf
+notAdvice: true
 ---
-
-<NotAdvice />
 
 ## In short
 
@@ -49,7 +48,7 @@ In hot months, keep buffalo under shade with good air flow. Give clean water at 
 
 ## Feeding
 
-NDDB's ration balancing programme looks at whether the animal is a cow or a buffalo, its age, milk yield and milk fat, and the feeds available. Buffalo milk is richer in fat, so a milking buffalo needs enough energy and protein to keep yield and fat up. Start with NDDB's broad fodder guide, then ask a local ration balancing resource person or your dairy cooperative to tune the ration. Our [feed guide](/blog/livestock/dairy-feed-ration-balancing-india/) explains more.
+NDDB's ration balancing programme looks at whether the animal is a cow or a buffalo, its age, milk yield and milk fat, and the feeds available. Buffalo milk is richer in fat, so a milking buffalo needs enough energy and protein to keep yield and fat up. Start with NDDB's broad fodder guide, then ask a local ration balancing resource person or your dairy cooperative to tune the ration. Our [feed guide](../../farm-business/feed/dairy-feed-ration-balancing-india.md) explains more.
 
 ## Breeding
 
@@ -64,7 +63,7 @@ Buffalo calving is often seasonal, and many breed better in cooler months. Becau
 
 ## Warning signs
 
-High fever, rapid breathing, swelling of the throat or brisket, drooling and sudden collapse can mean HS, which can kill within hours. Call a vet or the 1962 service at once. See [common diseases](/blog/livestock/common-livestock-diseases-india/).
+High fever, rapid breathing, swelling of the throat or brisket, drooling and sudden collapse can mean HS, which can kill within hours. Call a vet or the 1962 service at once. See [common diseases](../../health/diseases/common-livestock-diseases-india.md).
 
 ## Sources and checks
 

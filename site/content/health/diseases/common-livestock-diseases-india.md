@@ -21,9 +21,8 @@ sources:
   - https://icar.org.in/en/lumpy-skin-disease-lsd-vaccine-technology-commercialized-m-s-brilliant-bio-pharma-pvt-ltd-hyderabad
   - https://icar.org.in/sites/default/files/2022-06/Vaccines-for-Livestock-and-Poultry.pdf
   - https://icar.org.in/sites/default/files/2022-06/Gaushala-Booklet_Eng-Oct-2020.pdf
+notAdvice: true
 ---
-
-<NotAdvice />
 
 ## In short
 
@@ -76,6 +75,6 @@ ICAR lists theileriosis among protozoan diseases. It is carried by ticks and is 
 
 1. Separate the sick animal.
 2. Stop moving animals in or out.
-3. Call a vet or the 1962 service. See [helplines](/blog/livestock/veterinary-helplines-1962-india/).
+3. Call a vet or the 1962 service. See [helplines](../helplines/veterinary-helplines-1962-india.md).
 4. Do not sell or eat meat from a sick animal.
-5. Keep vaccination up to date. See [vaccination basics](/blog/livestock/livestock-vaccination-basics-india/).
+5. Keep vaccination up to date. See [vaccination basics](../vaccination/livestock-vaccination-basics-india.md).

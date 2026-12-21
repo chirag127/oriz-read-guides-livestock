@@ -19,9 +19,8 @@ sources:
   - https://icar.org.in/en/annual-preventive-goat-health-calendar
   - https://www.dahd.gov.in/static/uploads/2025/07/eb304279a63572d62e2abcf714a05e4d.pdf
   - https://www.dahd.gov.in/static/uploads/2025/08/828fa6d6df038328cf81813881f708d2.pdf
+notAdvice: true
 ---
-
-<NotAdvice />
 
 ## In short
 
@@ -71,7 +70,7 @@ Worms cause weight loss, pale eyelids and diarrhoea. Deworm on a plan set by you
 
 ## Starting a goat business
 
-If you plan a breeding farm, read the NLM rules on our [schemes guide](/blog/livestock/livestock-government-schemes-india/). Check the latest NLM operational guidelines before you prepare a project.
+If you plan a breeding farm, read the NLM rules on our [schemes guide](../../farm-business/schemes/livestock-government-schemes-india.md). Check the latest NLM operational guidelines before you prepare a project.
 
 ## Sources and checks
 

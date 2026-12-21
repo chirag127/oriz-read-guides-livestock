@@ -19,9 +19,8 @@ sources:
   - https://www.nddb.coop/services/animalnutrition/programmes/ration-balancing-programme
   - https://www.nddb.coop/sites/default/files/pdfs/Ration_Balancing_Programme%5B1%5D.pdf
   - https://www.nddb.coop/sites/default/files/pdfs/Handbook-of-Good-Dairy-Husbandry-Practices.pdf
+notAdvice: true
 ---
-
-<NotAdvice />
 
 ## In short
 

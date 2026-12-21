@@ -19,9 +19,8 @@ sources:
   - https://epubs.icar.org.in/index.php/IndFarm/article/download/166821/67547/546899
   - https://www.dahd.gov.in/static/uploads/2025/08/828fa6d6df038328cf81813881f708d2.pdf
   - https://www.dahd.gov.in/static/uploads/2025/07/eb304279a63572d62e2abcf714a05e4d.pdf
+notAdvice: true
 ---
-
-<NotAdvice />
 
 ## In short
 
@@ -72,7 +71,7 @@ For **Marek's disease** and **Gumboro (IBD)**, ICAR studies report day-one Marek
 
 ## Support for poultry units
 
-The National Livestock Mission gives a **50% capital subsidy**, which DAHD reports as up to **Rs 25 lakh**, for a rural poultry parent farm with at least 1,000 females and 100 males plus hatchery and brooding unit. See our [schemes guide](/blog/livestock/livestock-government-schemes-india/).
+The National Livestock Mission gives a **50% capital subsidy**, which DAHD reports as up to **Rs 25 lakh**, for a rural poultry parent farm with at least 1,000 females and 100 males plus hatchery and brooding unit. See our [schemes guide](../../farm-business/schemes/livestock-government-schemes-india.md).
 
 ## Sources and checks
 

@@ -20,9 +20,8 @@ sources:
   - https://www.dahd.gov.in/offerings/schemes-and-services/details/rashtriya-gokul-mission-rgm-updated-gTOxAjMtQWa
   - https://www.dahd.gov.in/schemes-programmes/lhdcp
   - https://www.dahd.gov.in/static/uploads/2025/08/828fa6d6df038328cf81813881f708d2.pdf
+notAdvice: true
 ---
-
-<NotAdvice />
 
 ## In short
 
@@ -51,7 +50,7 @@ Keep new animals apart from the herd for some days before mixing them, and check
 
 ## Feeding
 
-NDDB advises balancing the whole ration to each animal. The right amount depends on body weight, milk yield, milk fat, pregnancy and the feeds you have. As a broad starting point, NDDB gives **15 to 20 kg of green fodder** and **4 to 6 kg of dry fodder** per adult animal a day, with legume and non-legume green fodder in about a **1:3** ratio. Add concentrate for milk production and an area-specific mineral mixture. See our [feed guide](/blog/livestock/dairy-feed-ration-balancing-india/) for detail.
+NDDB advises balancing the whole ration to each animal. The right amount depends on body weight, milk yield, milk fat, pregnancy and the feeds you have. As a broad starting point, NDDB gives **15 to 20 kg of green fodder** and **4 to 6 kg of dry fodder** per adult animal a day, with legume and non-legume green fodder in about a **1:3** ratio. Add concentrate for milk production and an area-specific mineral mixture. See our [feed guide](../../farm-business/feed/dairy-feed-ration-balancing-india.md) for detail.
 
 ## Breeding
 
@@ -61,12 +60,12 @@ A cow that calves about once a year keeps milk coming. Watch for heat signs such
 
 - **FMD:** vaccine every six months under NADCP, free through the state campaign.
 - **Brucellosis:** one dose in a female calf's life under NADCP.
-- **HS and black quarter:** yearly vaccine before the monsoon in many areas. See [vaccination basics](/blog/livestock/livestock-vaccination-basics-india/).
+- **HS and black quarter:** yearly vaccine before the monsoon in many areas. See [vaccination basics](../../health/vaccination/livestock-vaccination-basics-india.md).
 - **Deworming and tick control:** follow your veterinarian's plan.
 
 ## When to call a vet
 
-Call quickly if an animal stops eating, has a high fever, has trouble breathing, shows skin lumps, drools heavily, limps, or has a hard or swollen udder. Keep the sick animal apart from the rest. Read our [helplines guide](/blog/livestock/veterinary-helplines-1962-india/) for how the 1962 service works.
+Call quickly if an animal stops eating, has a high fever, has trouble breathing, shows skin lumps, drools heavily, limps, or has a hard or swollen udder. Keep the sick animal apart from the rest. Read our [helplines guide](../../health/helplines/veterinary-helplines-1962-india.md) for how the 1962 service works.
 
 ## Sources and checks
 

@@ -20,9 +20,8 @@ sources:
   - https://dahd.gov.in/sites/default/files/2024-10/RS85.pdf
   - https://dahd.gov.in/sites/default/files/2024-10/RS95.pdf
   - https://nddb.coop/services/animalhealth/advisory
+notAdvice: true
 ---
-
-<NotAdvice />
 
 ## In short
 
@@ -76,7 +75,7 @@ This list is our practical advice. DAHD does not publish one national call scrip
 
 ## When it is an emergency
 
-Call at once for difficult calving, bloat, choking, heavy bleeding, sudden high fever with throat swelling (possible HS), or several sudden deaths. See [common diseases](/blog/livestock/common-livestock-diseases-india/).
+Call at once for difficult calving, bloat, choking, heavy bleeding, sudden high fever with throat swelling (possible HS), or several sudden deaths. See [common diseases](../diseases/common-livestock-diseases-india.md).
 
 ## Keep numbers ready before you need them
 
