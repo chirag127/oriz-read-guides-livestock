@@ -1,10 +1,9 @@
 ---
 type: Reference
-description: Decisions behind the livestock blog hub content (taxonomy, layout, frontmatter, YMYL rules, migration and corrected facts).
+title: "Decisions"
+description: "Decisions behind the livestock blog hub content (taxonomy, layout, frontmatter, YMYL rules, migration and corrected facts)."
 tags: [decisions, blog, livestock, ymyl, migration]
-generated:
-  by: claude
-  at: 2026-12-11
+generated: { by: "omp/gemini-4-carbon", at: "2026-12-22T20:00:00Z" }
 ---
 
 # Decisions
