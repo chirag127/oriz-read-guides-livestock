@@ -2,7 +2,7 @@
 okf_version: "0.3"
 title: Oriz blog livestock knowledge
 description: Content layout, frontmatter, site architecture, migration state and decisions for the livestock blog hub (oriz.in/blog/livestock/).
-license: "AGPL-3.0-or-later"
+license: "MIT"
 ---
 
 # Oriz blog livestock knowledge

@@ -11,7 +11,7 @@ interface Props {
 const { base, page, pages } = Astro.props
 const numbers = Array.from({ length: pages }, (_, i) => i + 1)
 const href = (n: number) => withBase(listingHref(base, n))
-const link = (current: boolean) => cn(buttonVariants({ variant: current ? 'default' : 'outline', size: 'sm' }))
+const link = (current: boolean) => cn(buttonVariants({ variant: current ? 'secondary' : 'ghost', size: 'sm' }), 'rounded-md')
 ---
 {pages > 1 && (
   <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">

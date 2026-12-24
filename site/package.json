@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "description": "Oriz livestock guide hub (oriz.in/blog/livestock/): Astro 7 static site of MDX posts.",
-  "license": "AGPL-3.0-or-later",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22.12.0"

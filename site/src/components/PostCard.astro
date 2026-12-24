@@ -14,8 +14,8 @@ const fm = post.frontmatter
 const sub = findSubcategory(fm.category, fm.subcategory)
 const where = `${findCategory(fm.category)?.title}${sub ? ` / ${sub.title}` : ''}`
 ---
-<a href={withBase(postHref(fm.slug))} class="block h-full rounded-xl outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
-  <Card size="sm" className="h-full transition-colors hover:bg-muted">
+<a href={withBase(postHref(fm.slug))} class="block h-full min-w-0 break-words rounded-xl outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+  <Card size="sm" className="h-full min-w-0 transition-colors hover:bg-muted">
     <CardHeader>
       <div class="flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
         {fm.type === 'pillar' && <Badge>Complete guide</Badge>}
@@ -24,6 +24,6 @@ const where = `${findCategory(fm.category)?.title}${sub ? ` / ${sub.title}` : ''
       <CardTitle className="text-lg leading-snug"><h3>{fm.title}</h3></CardTitle>
       <CardDescription className="line-clamp-3">{fm.description}</CardDescription>
     </CardHeader>
-    <CardFooter className="mt-auto text-xs text-muted-foreground">Updated <time datetime={fm.updated}>{formatDate(fm.updated)}</time> · {post.readingMinutes} min read</CardFooter>
+    <CardFooter className="mt-auto flex-wrap gap-x-1 gap-y-1 text-xs text-muted-foreground">Updated <time datetime={fm.updated}>{formatDate(fm.updated)}</time> · {post.readingMinutes} min read</CardFooter>
   </Card>
 </a>
