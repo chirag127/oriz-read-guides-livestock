@@ -4,15 +4,15 @@
 
 Run in `site`; commands come from `site/package.json`.
 
-- Install: `npm ci`.
-- dev: `npm run dev`.
-- build: `npm run build`.
-- typecheck: `npm run typecheck`.
-- check: `npm run check`.
-- lint: `npm run lint`.
-- test: `npm run test`.
-- check:budget: `npm run check:budget`.
-- preview: `npm run preview`.
+- Install with pnpm 12.28.0: `pnpm install --frozen-lockfile`.
+- dev: `pnpm run dev`.
+- build: `pnpm run build`.
+- typecheck: `pnpm run typecheck`.
+- check: `pnpm run check`.
+- lint: `pnpm run lint`.
+- test: `pnpm run test`.
+- check:budget: `pnpm run check:budget`.
+- preview: `pnpm run preview`.
 
 ## Ownership
 
