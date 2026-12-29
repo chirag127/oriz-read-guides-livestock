@@ -1,5 +1,6 @@
-@import '@chirag127/oriz-design/globals.css';
-@import '@chirag127/oriz-shell/shell.css';
+@import '@chirag127/oriz-theme/globals.css';
+@import '@chirag127/oriz-theme/shell.css';
+@import '@chirag127/oriz-astro/sources.css';
 @plugin "@tailwindcss/typography";
 
 :root {
@@ -22,7 +23,7 @@ html {
 
 /* Typography utilities otherwise override the shared reading component. */
 .prose.oriz-reading {
-  font-size: 1.125rem;
+  font-size: 1rem;
   line-height: 1.75;
 }
 
